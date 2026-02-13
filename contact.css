@@ -1,0 +1,318 @@
+:root {
+    /* Couleurs principales */
+    --primary-color: #f7931e;
+    --primary-hover: #e67e00;
+    --secondary-color: #2f4a92;
+    --dark-blue: #1E3A8A;
+    --light-gray: #e9e4e4;
+    --input-bg: #e5e5e5;
+    --white: #ffffff;
+    --text-dark: #333;
+    
+    /* Espacements */
+    --spacing-xs: 10px;
+    --spacing-sm: 20px;
+    --spacing-md: 40px;
+    --spacing-lg: 60px;
+    --spacing-xl: 80px;
+    
+    /* Border radius */
+    --radius-sm: 5px;
+    --radius-md: 10px;
+    --radius-lg: 20px;
+    --radius-xl: 30px;
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.4s ease;
+    
+    /* Ombres */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 5px 15px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.image-line {
+    position: relative;
+    width: 100%;
+}
+
+.contact-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(50%);
+}
+
+.contact-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+}
+
+.contact-text h1 {
+    position: static;
+    font-size: clamp(1.5rem, 5vw, 3rem);
+    color: white;
+    margin: 0;
+    padding: 0 20px;
+}
+
+p {
+    font-size: clamp(1.2rem, 4vw, 1.8rem);
+    text-align: center;
+    position: relative;
+    margin: 40px auto 60px;
+    padding: 0 20px;
+}
+
+p::after {
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    width: 100px;
+    transform: translateX(-50%);
+    height: 4px;
+    background: #e67e00;    
+}
+
+.formulaire {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 30px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+    gap: 40px;
+}
+
+.img {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact2 {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Style pou kontenyè fòm lan */
+.form-container {
+    flex: 1;
+    width: 100%;
+    max-width: 500px;
+    margin: 0;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Style pou gwoup chak chan */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Style pou label yo */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Style pou input ak textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Efè lè w klike sou input yo */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #e67e00;
+    box-shadow: 0 0 0 3px rgba(230, 126, 0, 0.1);
+}
+
+/* Style pou textarea */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+/* Style pou bouton soumèt */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: #e67e00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 126, 0, 0.3);
+    background: #f7931e;
+}
+
+/* Endikasyon pou chan obligatwa */
+.required {
+    color: #e74c3c;
+}
+
+/* ============================================ */
+/* MEDIA QUERIES - RESPONSIVE DESIGN */
+/* ============================================ */
+
+/* Tablets (max 992px) */
+@media screen and (max-width: 992px) {
+    .formulaire {
+        gap: 30px;
+        padding: 0 15px;
+    }
+    
+    .contact-image {
+        height: 300px;
+    }
+    
+    .form-container {
+        padding: 25px;
+    }
+    
+    p {
+        font-size: 1.5rem;
+        margin: 30px auto 50px;
+    }
+}
+
+/* Tablets petits (max 768px) */
+@media screen and (max-width: 768px) {
+    .formulaire {
+        flex-direction: column;
+        gap: 20px;
+        margin: 20px auto;
+    }
+    
+    .img {
+        width: 100%;
+        order: -1;
+    }
+    
+    .contact2 {
+        max-width: 100%;
+    }
+    
+    .form-container {
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    
+    .contact-image {
+        height: 250px;
+    }
+    
+    p {
+        font-size: 1.3rem;
+        margin: 25px auto 40px;
+    }
+    
+    p::after {
+        width: 80px;
+    }
+}
+
+/* Mobile (max 480px) */
+@media screen and (max-width: 480px) {
+    .formulaire {
+        margin: 15px auto;
+        padding: 0 10px;
+    }
+    
+    .form-container {
+        padding: 15px;
+        border-radius: 8px;
+    }
+    
+    .form-group {
+        margin-bottom: 15px;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+    
+    textarea {
+        min-height: 100px;
+    }
+    
+    .submit-btn {
+        padding: 12px;
+        font-size: 15px;
+    }
+    
+    .contact-image {
+        height: 200px;
+    }
+    
+    p {
+        font-size: 1.1rem;
+        margin: 20px auto 30px;
+    }
+    
+    p::after {
+        width: 60px;
+        height: 3px;
+    }
+    
+    label {
+        font-size: 13px;
+    }
+}
+
+/* Très petits mobiles (max 360px) */
+@media screen and (max-width: 360px) {
+    .form-container {
+        padding: 12px;
+    }
+    
+    p {
+        font-size: 1rem;
+    }
+    
+    .contact-image {
+        height: 180px;
+    }
+}

@@ -3,150 +3,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ESHPS - École Secours d'En Haut de Puits-Sales - Éducation de qualité à Depuis-Sales">
     <link rel="icon" type="image/png" href="image/logo.png">
-    <title>ESHPS</title>
+    <title>ESHPS - Accueil</title>
     <link rel="stylesheet" href="all.css">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <!--Mon header-->
+    <!-- En-tête du site -->
     <header>
         <img src="image/logo.png" class="logo" alt="Logo ESHPS">
-        <nav class="main-header">
-            <a href="#">Accueil</a>
-            <a href="Services.html">Services</a>
-            <a href="about.html">Apropos</a>
+        <nav class="main-header" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">À propos</a>
             <a href="contact.html">Contact</a>
         </nav>
     </header>  
-    <!--fin du header-->
+    <!-- Fin du header -->
 
     <main>
-        <!--La partie video-->
-        <video autoplay muted loop>
-            <source src="video/ecole.mp4" type="video/mp4">
-        </video>
-        <div class="looptext">
-            <h1>ESHPS</h1>
-            <h2>Ecole secours d'en haut de puits-sales</h2>
-            <button>En savoir plus</button>
-        </div>
-        <!--fin de la partie video-->
-
-        <!--Les trucs a aligner-->
-        <p class="shol">ESHPS</p>
-        <div class="maining">
-            <div class="lineOne">
-                <h3>Notre Histoire</h3>
-                <p>Fondée à Depuis-Sales, l'École Secours d'En Haut est née d'une vision simple mais puissante : offrir une éducation de qualité, accessible et porteuse d'avenir, même dans les zones les plus modestes.</p>
-                <p>À ses débuts, l'école accueillait un nombre limité d'élèves dans des conditions simples, mais avec une détermination solide : former des esprits disciplinés, responsables et utiles à la société. Grâce à l'engagement des fondateurs, des enseignants et de la communauté locale, l'École Secours d'En Haut a grandi pas à pas.</p>
-                <p>Aujourd'hui, elle s'impose comme un espace d'apprentissage structuré, où l'éducation académique va de pair avec les valeurs morales, le respect, la solidarité et le sens du devoir. L'école accompagne les élèves dès leurs premières années jusqu'aux niveaux supérieurs, en mettant l'accent sur l'excellence, la rigueur et la confiance en soi.</p>
-                <button>En savoir plus</button>
-            </div>
-            <div class="lineTwo">
-                <img src="image/mupha.jpeg" class="muph" alt="Image école">
-            </div>
-        </div>
-        <!--fin des trucs a aligner-->
-
-        <!--Les boites-->
-        <p class="shol">Notre vision</p>
-        <section>
-            <div class="boxOne">
-                <h5>Succès</h5>
-            </div>
-            <div class="boxOne">
-                <h5>Discipline</h5>
-            </div>
-            <div class="boxOne">
-                <h5>Responsabilité</h5>
+        <!-- Section vidéo hero -->
+        <section class="video-hero" aria-label="Présentation de l'école">
+            <video autoplay muted loop playsinline aria-hidden="true">
+                <source src="video/ecole.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture de vidéos.
+            </video>
+            <div class="looptext">
+                <h1>ESHPS</h1>
+                <h2>École Secours d'En Haut de Puits-Sales</h2>
+                <button type="button" onclick="scrollToSection('eshps')" aria-label="En savoir plus sur l'ESHPS">En savoir plus</button>
             </div>
         </section>
-        <!--fin des boites -->
+        <!-- Fin de la section vidéo -->
 
-        <!--un boite integere-->
-        <div class="main-box">
-            <div class="imalign">
-                <img src="image/hand.png" class="hand" alt="Main">
+        <!-- Section histoire de l'école -->
+        <section class="history-section" id="eshps">
+            <h2 class="shol">ESHPS</h2>
+            <div class="maining">
+                <article class="lineOne">
+                    <h3>Notre Histoire</h3>
+                    <p>Fondée à Puits-Sales, l'École Secours d'En Haut est née d'une vision simple mais puissante : offrir une éducation de qualité, accessible et porteuse d'avenir, même dans les zones les plus modestes.</p>
+                    <p>À ses débuts, l'école accueillait un nombre limité d'élèves dans des conditions simples, mais avec une détermination solide : former des esprits disciplinés, responsables et utiles à la société. Grâce à l'engagement des fondateurs, des enseignants et de la communauté locale, l'École Secours d'En Haut a grandi pas à pas.</p>
+                    <p>Aujourd'hui, elle s'impose comme un espace d'apprentissage structuré, où l'éducation académique va de pair avec les valeurs morales, le respect, la solidarité et le sens du devoir. L'école accompagne les élèves dès leurs premières années jusqu'aux niveaux supérieurs, en mettant l'accent sur l'excellence, la rigueur et la confiance en soi.</p>
+                    <button type="button">En savoir plus</button>
+                </article>
+                <div class="lineTwo">
+                    <img src="image/mupha.jpeg" class="muph" alt="Vue de l'école ESHPS">
+                </div>
             </div>
-            <div class="textaligne">
-                <p>Implantée au cœur de Depuis-Sales, l'École Secours d'En Haut se veut plus qu'un établissement scolaire : c'est un lieu d'espoir, de transformation et de préparation pour l'avenir.</p>
-                <p>Notre ambition est claire : former les leaders de demain, capables de relever les défis du monde moderne tout en restant fidèles à leurs valeurs.</p>
-                <button>En savoir plus</button>
-                <button>Contactez-nous</button>
-            </div>
-        </div>
-        <!--fin de la boite integrer-->
+        </section>
+        <!-- Fin de la section histoire -->
 
-        <section class="contact">
+        <!-- Section vision -->
+        <section class="vision-section" aria-labelledby="vision-title">
+            <h2 class="shol" id="vision-title">Notre vision</h2>
+            <div class="vision-cards">
+                <article class="boxOne">
+                    <h3>Succès</h3>
+                    <p>Former des élèves qui excellent dans leurs domaines et atteignent leurs objectifs personnels et académiques.</p>
+                </article>
+                <article class="boxOne">
+                    <h3>Discipline</h3>
+                    <p>Inculquer le sens de la responsabilité, l'organisation et la rigueur nécessaires à la réussite.</p>
+                </article>
+                <article class="boxOne">
+                    <h3>Responsabilité</h3>
+                    <p>Développer des citoyens conscients, engagés et capables de contribuer positivement à la société.</p>
+                </article>
+            </div>
+        </section>
+        <!-- Fin de la section vision -->
+
+        <!-- Section mission -->
+        <section class="mission-section">
+            <div class="main-box">
+                <div class="imalign">
+                    <img src="image/hand.png" class="hand" alt="Symbole d'engagement et de solidarité">
+                </div>
+                <article class="textaligne">
+                    <p>Implantée au cœur de Puits-Sales, l'École Secours d'En Haut se veut plus qu'un établissement scolaire : c'est un lieu d'espoir, de transformation et de préparation pour l'avenir.</p>
+                    <p>Notre ambition est claire : former les leaders de demain, capables de relever les défis du monde moderne tout en restant fidèles à leurs valeurs.</p>
+                    <div class="mission-buttons">
+                        <button type="button">En savoir plus</button>
+                        <button type="button">Contactez-nous</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- Fin de la section mission -->
+
+        <!-- Section contact -->
+        <section class="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title" class="visually-hidden">Contactez-nous</h2>
+            
             <div class="left">
                 <div class="card">
-                    <h4>📍 Adresse</h4>
+                    <h3><span aria-hidden="true">📍</span> Adresse</h3>
                     <p>5ème section Aquin Frangipagne Mouilage</p>
                 </div>
                 <div class="card">
-                    <h4>📞 Téléphone</h4>
-                    <p>+509 XX XX XXXX</p>
+                    <h3><span aria-hidden="true">📞</span> Téléphone</h3>
+                    <p><a href="tel:+509XXXXXXXX">+509 XX XX XXXX</a></p>
                 </div>
                 <div class="card">
-                    <h4>✉️ Email</h4>
-                    <p>contact@eshps.edu.ht</p>
+                    <h3><span aria-hidden="true">✉️</span> Email</h3>
+                    <p><a href="mailto:contact@eshps.edu.ht">contact@eshps.edu.ht</a></p>
                 </div>
-                <button class="contact-btn">Comment nous contacter</button>
+                <button type="button" class="contact-btn">Comment nous contacter</button>
             </div>
 
             <div class="right">
-                <form>
-                    <label>Nom*</label>
-                    <input type="text" required>
+                <form action="#" method="post" aria-label="Formulaire de contact">
+                    <div class="form-group">
+                        <label for="contact-name">Nom<span aria-label="requis">*</span></label>
+                        <input type="text" id="contact-name" name="name" required>
+                    </div>
 
-                    <label>Email*</label>
-                    <input type="email" required>
+                    <div class="form-group">
+                        <label for="contact-email">Email<span aria-label="requis">*</span></label>
+                        <input type="email" id="contact-email" name="email" required>
+                    </div>
 
-                    <label>Numéro de téléphone*</label>
-                    <input type="tel" required>
+                    <div class="form-group">
+                        <label for="contact-phone">Numéro de téléphone<span aria-label="requis">*</span></label>
+                        <input type="tel" id="contact-phone" name="phone" required>
+                    </div>
 
-                    <label>Message*</label>
-                    <textarea required></textarea>
+                    <div class="form-group">
+                        <label for="contact-message">Message<span aria-label="requis">*</span></label>
+                        <textarea id="contact-message" name="message" rows="5" required></textarea>
+                    </div>
+
                     <button type="submit" class="contact-btn">Envoyer le message</button>
                 </form>
             </div>
         </section>
+        <!-- Fin de la section contact -->
     </main>
 
-    <!--Le footer-->
+    <!-- Pied de page -->
     <footer>
         <div class="footer-content">
             <div class="footer-top">
                 <img src="image/logo.png" class="logo-footer" alt="Logo ESHPS">
-                <nav class="main-footer">
+                <nav class="main-footer" aria-label="Navigation secondaire">
                     <a href="index.html">Accueil</a>
-                    <a href="Services.html">Services</a>
-                    <a href="about.html">Apropos</a>
+                    <a href="services.html">Services</a>
+                    <a href="about.html">À propos</a>
                     <a href="contact.html">Contact</a>
                 </nav>
             </div>
 
             <div class="footer-newsletter">
-                <h3>Welcome to learn about ESHPS</h3> 
+                <h3>Bienvenue à l'ESHPS</h3> 
                 <p>Depuis sa création, l'ESHPS s'est engagée à offrir une éducation de qualité, axée sur l'innovation et la recherche, afin de préparer les étudiants à relever les défis du monde moderne.</p>
                 
-                <div class="newsletter-form">
-                    <input class="emailput" type="email" placeholder="Votre email ici...">
-                    <button>S'inscrire</button>
-                </div>
+                <form class="newsletter-form" aria-label="Inscription à la newsletter">
+                    <label for="newsletter-email" class="visually-hidden">Votre adresse email</label>
+                    <input id="newsletter-email" class="emailput" type="email" name="email" placeholder="Votre email ici..." required>
+                    <button type="submit">S'inscrire</button>
+                </form>
             </div>
 
-            <div class="socialmedia">
-                <a href="#"><img src="image/facebook.png" alt="Facebook"></a>
-                <a href="#"><img src="image/tiktok.png" alt="TikTok"></a>
-                <a href="#"><img src="image/instagram.png" alt="Instagram"></a>
-                <a href="#"><img src="image/youtube.png" alt="YouTube"></a>
-                <a href="#"><img src="image/whatsapp.png" alt="WhatsApp"></a>
-            </div>
+            <nav class="socialmedia" aria-label="Réseaux sociaux">
+                <a href="#" aria-label="Suivez-nous sur Facebook">
+                    <img src="image/facebook.png" alt="">
+                </a>
+                <a href="#" aria-label="Suivez-nous sur TikTok">
+                    <img src="image/tiktok.png" alt="">
+                </a>
+                <a href="#" aria-label="Suivez-nous sur Instagram">
+                    <img src="image/instagram.png" alt="">
+                </a>
+                <a href="#" aria-label="Suivez-nous sur YouTube">
+                    <img src="image/youtube.png" alt="">
+                </a>
+                <a href="#" aria-label="Contactez-nous sur WhatsApp">
+                    <img src="image/whatsapp.png" alt="">
+                </a>
+            </nav>
 
             <p class="ps">ESHPS 2026 | Tous droits réservés</p>
         </div>
     </footer>
+
+    <!-- Scripts -->
+    <script src="index.js"></script>
 </body>
 </html>
